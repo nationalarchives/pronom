@@ -1,0 +1,42 @@
+{
+  "formatName": "WebAssembly Text Format",
+  "formatDescription": "WebAssembly Text Format (WAT) is the human-readable text representation of a WebAssembly module. It provides a structured S-expression syntax for inspecting, authoring, and debugging WebAssembly code before compiling it into the binary WebAssembly format.",
+  "binaryFileFormat": "Text",
+  "formatNote": "WAT files are plain UTF-8 text structured as S-expressions.",
+  "formatAliases": "WAT",
+  "formatTypes": "Text (Unstructured)",
+  "internalSignatures": [
+    {
+      "name": "WebAssembly Text Format",
+      "note": "Matches '(module' near the beginning of the file, allowing for leading whitespace, UTF-8 BOM, or header comments.",
+      "byteSequences": [
+        {
+          "positionType": "Absolute from BOF",
+          "offset": 0,
+          "maxOffset": 1024,
+          "byteSequence": "286D6F64756C65",
+          "endianness": null
+        }
+      ]
+    }
+  ],
+  "externalSignatures": [
+    {
+      "externalSignature": "wat",
+      "signatureType": "File extension"
+    }
+  ],
+  "relationships": [
+    {
+      "relationshipType": "Equivalent to",
+      "relatedFormatID": 0,
+      "relatedFormatName": "WebAssembly Binary Format"
+    }
+  ],
+  "supportedBy": [
+    200
+  ],
+  "developedBy": [
+    200
+  ]
+}
