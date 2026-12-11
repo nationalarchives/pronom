@@ -1,0 +1,48 @@
+{
+  "formatName": "WebAssembly Binary Format",
+  "version": "1",
+  "formatDescription": "WebAssembly (Wasm) is a binary instruction format for a stack-based virtual machine. Designed as a portable compilation target for high-level programming languages, it enables deployment on the web for client and server applications as well as standalone runtimes.",
+  "formatNote": "Version 1 is shared across WebAssembly 1.0, 2.0, and 3.0 specifications.",
+  "formatAliases": "Wasm",
+  "formatTypes": null,
+  "identifiers": [
+    {
+      "identifierText": "application/wasm",
+      "identifierType": "MIME"
+    }
+  ],
+  "internalSignatures": [
+    {
+      "name": "WebAssembly Binary Format v1",
+      "note": "4-byte magic number (0x00 'a' 's' 'm') followed by 4-byte little-endian version 1.",
+      "byteSequences": [
+        {
+          "positionType": "Absolute from BOF",
+          "offset": 0,
+          "maxOffset": 0,
+          "byteSequence": "0061736D01000000",
+          "endianness": "Little-endian"
+        }
+      ]
+    }
+  ],
+  "externalSignatures": [
+    {
+      "externalSignature": "wasm",
+      "signatureType": "File extension"
+    }
+  ],
+  "relationships": [
+    {
+      "relationshipType": "Equivalent to",
+      "relatedFormatID": 0,
+      "relatedFormatName": "WebAssembly Text Format"
+    }
+  ],
+  "supportedBy": [
+    200
+  ],
+  "developedBy": [
+    200
+  ]
+}
