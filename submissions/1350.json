@@ -36,14 +36,23 @@
     {
       "relationshipType": "Has lower priority than",
       "relatedFormatID": 2169,
-      "relatedFormatName": "Autodesk Revit Family File 2019",
+      "relatedFormatName": "Autodesk Revit Family File",
+      "relatedFormatVersion": "2019",
       "relatedFormatPUID": "fmt/1351"
     },
     {
       "relationshipType": "Has priority over",
       "relatedFormatID": 2164,
-      "relatedFormatName": "Autodesk Revit File 4",
+      "relatedFormatName": "Autodesk Revit File",
+      "relatedFormatVersion": "Pre-2008",
       "relatedFormatPUID": "fmt/1346"
+    },
+    {
+      "relationshipType": "Has priority over",
+      "relatedFormatID": "TBD-1",
+      "relatedFormatName": "Autodesk Revit Project File",
+      "relatedFormatVersion": "Generic",
+      "relatedFormatPUID": "fmt/TBD-1"
     }
   ],
   "supportedBy": [
@@ -65,14 +74,8 @@
               "subSequences": [
                 {
                   "position": "1",
-                  "subSeqMinOffset": "0",
-                  "subSeqMaxOffset": "0",
-                  "sequence": "0D 00 00 00"
-                },
-                {
-                  "position": "2",
-                  "subSeqMinOffset": "10",
-                  "subSeqMaxOffset": "10",
+                  "subSeqMinOffset": "14",
+                  "subSeqMaxOffset": "14",
                   "sequence": "04 00 00 00 32 00 30 00 31 00 39 00"
                 }
               ],
@@ -89,23 +92,7 @@
                   "position": "1",
                   "subSeqMinOffset": "0",
                   "subSeqMaxOffset": "0",
-                  "sequence": "62 19 22 05 1A 00 00 00"
-                }
-              ],
-              "reference": "BOFoffset"
-            }
-          ]
-        },
-        {
-          "path": "Formats/Latest",
-          "byteSequences": [
-            {
-              "subSequences": [
-                {
-                  "position": "1",
-                  "subSeqMinOffset": "0",
-                  "subSeqMaxOffset": "0",
-                  "sequence": "1F 8B 08"
+                  "sequence": "62 19 22 05"
                 }
               ],
               "reference": "BOFoffset"

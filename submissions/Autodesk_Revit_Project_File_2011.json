@@ -36,14 +36,16 @@
     {
       "relationshipType": "Has lower priority than",
       "relatedFormatID": "TBD-21",
-      "relatedFormatName": "Autodesk Revit Family File 2011",
+      "relatedFormatName": "Autodesk Revit Family File",
+      "relatedFormatVersion": "2011",
       "relatedFormatPUID": "fmt/TBD-21"
     },
     {
       "relationshipType": "Has priority over",
-      "relatedFormatID": 2164,
-      "relatedFormatName": "Autodesk Revit File 4",
-      "relatedFormatPUID": "fmt/1346"
+      "relatedFormatID": "TBD-1",
+      "relatedFormatName": "Autodesk Revit Project File",
+      "relatedFormatVersion": "Generic",
+      "relatedFormatPUID": "fmt/TBD-1"
     }
   ],
   "supportedBy": [
@@ -65,18 +67,12 @@
               "subSequences": [
                 {
                   "position": "1",
-                  "subSeqMinOffset": "0",
-                  "subSeqMaxOffset": "0",
-                  "sequence": "03 00 00 00"
-                },
-                {
-                  "position": "2",
-                  "subSeqMinOffset": "14",
-                  "subSeqMaxOffset": "14",
+                  "subSeqMinOffset": "18",
+                  "subSeqMaxOffset": "18",
                   "sequence": "41 00 75 00 74 00 6F 00 64 00 65 00 73 00 6B 00 20 00 52 00 65 00 76 00 69 00 74 00"
                 },
                 {
-                  "position": "3",
+                  "position": "2",
                   "subSeqMinOffset": "0",
                   "subSeqMaxOffset": "30",
                   "sequence": "20 00 32 00 30 00 31 00 31 00 20 00 28 00 42 00 75 00 69 00 6C 00 64 00 3A 00"
@@ -95,23 +91,7 @@
                   "position": "1",
                   "subSeqMinOffset": "0",
                   "subSeqMaxOffset": "0",
-                  "sequence": "62 19 22 05 17 00 00 00"
-                }
-              ],
-              "reference": "BOFoffset"
-            }
-          ]
-        },
-        {
-          "path": "Formats/Latest",
-          "byteSequences": [
-            {
-              "subSequences": [
-                {
-                  "position": "1",
-                  "subSeqMinOffset": "0",
-                  "subSeqMaxOffset": "0",
-                  "sequence": "1F 8B 08"
+                  "sequence": "62 19 22 05"
                 }
               ],
               "reference": "BOFoffset"

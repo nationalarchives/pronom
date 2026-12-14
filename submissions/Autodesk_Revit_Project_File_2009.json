@@ -36,14 +36,16 @@
     {
       "relationshipType": "Has lower priority than",
       "relatedFormatID": "TBD-20",
-      "relatedFormatName": "Autodesk Revit Family File 2009",
+      "relatedFormatName": "Autodesk Revit Family File",
+      "relatedFormatVersion": "2009",
       "relatedFormatPUID": "fmt/TBD-20"
     },
     {
       "relationshipType": "Has priority over",
-      "relatedFormatID": 2164,
-      "relatedFormatName": "Autodesk Revit File 4",
-      "relatedFormatPUID": "fmt/1346"
+      "relatedFormatID": "TBD-1",
+      "relatedFormatName": "Autodesk Revit Project File",
+      "relatedFormatVersion": "Generic",
+      "relatedFormatPUID": "fmt/TBD-1"
     }
   ],
   "supportedBy": [
@@ -89,23 +91,7 @@
                   "position": "1",
                   "subSeqMinOffset": "0",
                   "subSeqMaxOffset": "0",
-                  "sequence": "62 19 22 05 17 00 00 00"
-                }
-              ],
-              "reference": "BOFoffset"
-            }
-          ]
-        },
-        {
-          "path": "Formats/Latest",
-          "byteSequences": [
-            {
-              "subSequences": [
-                {
-                  "position": "1",
-                  "subSeqMinOffset": "0",
-                  "subSeqMaxOffset": "0",
-                  "sequence": "1F 8B 08"
+                  "sequence": "62 19 22 05"
                 }
               ],
               "reference": "BOFoffset"
