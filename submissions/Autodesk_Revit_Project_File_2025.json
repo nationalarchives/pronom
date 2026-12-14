@@ -1,0 +1,101 @@
+{
+  "fileFormatID": "TBD-17",
+  "formatName": "Autodesk Revit Project File",
+  "version": "2025",
+  "formatDescription": "Autodesk Revit is 3D modeling software. RTE (template) files and RVT (project) files are actual Revit projects. RFA (family) files and RFT (family template) files are family files that can either be loaded into a project or saved externally.",
+  "releaseDate": null,
+  "binaryFileFormat": null,
+  "formatNote": null,
+  "lastUpdatedDate": "11 Dec 2026",
+  "formatProvenance": "This format can be identified via a container signature in DROID version 6 or later. The PRONOM database cannot currently represent container signatures.",
+  "formatSourceDate": "11 Dec 2026",
+  "formatDisclosure": null,
+  "formatEnvironment": null,
+  "formatRisk": null,
+  "formatAliases": null,
+  "formatTypes": "Model",
+  "formatFamilies": null,
+  "identifiers": [
+    {
+      "identifierText": "fmt/TBD-17",
+      "identifierType": "PUID"
+    }
+  ],
+  "internalSignatures": [],
+  "externalSignatures": [
+    {
+      "externalSignature": "rvt",
+      "signatureType": "File extension"
+    },
+    {
+      "externalSignature": "rte",
+      "signatureType": "File extension"
+    }
+  ],
+  "relationships": [
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-34",
+      "relatedFormatName": "Autodesk Revit Family File",
+      "relatedFormatVersion": "2025",
+      "relatedFormatPUID": "fmt/TBD-34"
+    },
+    {
+      "relationshipType": "Has priority over",
+      "relatedFormatID": "TBD-1",
+      "relatedFormatName": "Autodesk Revit Project File",
+      "relatedFormatVersion": "Generic",
+      "relatedFormatPUID": "fmt/TBD-1"
+    }
+  ],
+  "supportedBy": [
+    18
+  ],
+  "developedBy": [
+    18
+  ],
+  "containerSignatures": [
+    {
+      "containerType": "OLE2",
+      "id": "43220",
+      "description": "AutoDesk Revit Project File 2025",
+      "files": [
+        {
+          "path": "BasicFileInfo",
+          "byteSequences": [
+            {
+              "subSequences": [
+                {
+                  "position": "1",
+                  "subSeqMinOffset": "14",
+                  "subSeqMaxOffset": "14",
+                  "sequence": "04 00 00 00 32 00 30 00 32 00 35 00"
+                }
+              ],
+              "reference": "BOFoffset"
+            }
+          ]
+        },
+        {
+          "path": "Contents",
+          "byteSequences": [
+            {
+              "subSequences": [
+                {
+                  "position": "1",
+                  "subSeqMinOffset": "0",
+                  "subSeqMaxOffset": "0",
+                  "sequence": "62 19 22 05"
+                }
+              ],
+              "reference": "BOFoffset"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "submittedBy": [
+    244
+  ]
+}
