@@ -1,0 +1,342 @@
+{
+  "fileFormatID": 2164,
+  "formatName": "Autodesk Revit File",
+  "version": "4",
+  "formatDescription": "Autodesk Revit is 3D modeling software. RTE (template) files and RVT (project) files are actual Revit projects. RFA (family) files and RFT (family template) files are family files that can either be loaded into a project or saved externally.",
+  "releaseDate": null,
+  "binaryFileFormat": null,
+  "formatNote": null,
+  "lastUpdatedDate": "11 Dec 2026",
+  "formatProvenance": "This format can be identified via a container signature in DROID version 6 or later. The PRONOM database cannot currently represent container signatures.",
+  "formatSourceDate": "20 Jan 2020",
+  "formatDisclosure": null,
+  "formatEnvironment": null,
+  "formatRisk": null,
+  "formatAliases": null,
+  "formatTypes": "Model",
+  "formatFamilies": null,
+  "identifiers": [
+    {
+      "identifierText": "fmt/1346",
+      "identifierType": "PUID"
+    }
+  ],
+  "internalSignatures": [],
+  "externalSignatures": [
+    {
+      "externalSignature": "rvt",
+      "signatureType": "File extension"
+    },
+    {
+      "externalSignature": "rfa",
+      "signatureType": "File extension"
+    },
+    {
+      "externalSignature": "rte",
+      "signatureType": "File extension"
+    },
+    {
+      "externalSignature": "rft",
+      "signatureType": "File extension"
+    }
+  ],
+  "relationships": [
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": 2165,
+      "relatedFormatName": "Autodesk Revit Project File 2008",
+      "relatedFormatPUID": "fmt/1347"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": 2166,
+      "relatedFormatName": "Autodesk Revit Family File 2008",
+      "relatedFormatPUID": "fmt/1348"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": 2167,
+      "relatedFormatName": "Autodesk Revit Family File 2010",
+      "relatedFormatPUID": "fmt/1349"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": 2168,
+      "relatedFormatName": "Autodesk Revit Project File 2019",
+      "relatedFormatPUID": "fmt/1350"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": 2169,
+      "relatedFormatName": "Autodesk Revit Family File 2019",
+      "relatedFormatPUID": "fmt/1351"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-1",
+      "relatedFormatName": "Autodesk Revit Project File Pre-2008",
+      "relatedFormatPUID": "fmt/TBD-1"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-2",
+      "relatedFormatName": "Autodesk Revit Project File 2009",
+      "relatedFormatPUID": "fmt/TBD-2"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-3",
+      "relatedFormatName": "Autodesk Revit Project File 2010",
+      "relatedFormatPUID": "fmt/TBD-3"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-4",
+      "relatedFormatName": "Autodesk Revit Project File 2011",
+      "relatedFormatPUID": "fmt/TBD-4"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-5",
+      "relatedFormatName": "Autodesk Revit Project File 2012",
+      "relatedFormatPUID": "fmt/TBD-5"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-6",
+      "relatedFormatName": "Autodesk Revit Project File 2013",
+      "relatedFormatPUID": "fmt/TBD-6"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-7",
+      "relatedFormatName": "Autodesk Revit Project File 2014",
+      "relatedFormatPUID": "fmt/TBD-7"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-8",
+      "relatedFormatName": "Autodesk Revit Project File 2015",
+      "relatedFormatPUID": "fmt/TBD-8"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-9",
+      "relatedFormatName": "Autodesk Revit Project File 2016",
+      "relatedFormatPUID": "fmt/TBD-9"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-10",
+      "relatedFormatName": "Autodesk Revit Project File 2017",
+      "relatedFormatPUID": "fmt/TBD-10"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-11",
+      "relatedFormatName": "Autodesk Revit Project File 2018",
+      "relatedFormatPUID": "fmt/TBD-11"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-12",
+      "relatedFormatName": "Autodesk Revit Project File 2020",
+      "relatedFormatPUID": "fmt/TBD-12"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-13",
+      "relatedFormatName": "Autodesk Revit Project File 2021",
+      "relatedFormatPUID": "fmt/TBD-13"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-14",
+      "relatedFormatName": "Autodesk Revit Project File 2022",
+      "relatedFormatPUID": "fmt/TBD-14"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-15",
+      "relatedFormatName": "Autodesk Revit Project File 2023",
+      "relatedFormatPUID": "fmt/TBD-15"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-16",
+      "relatedFormatName": "Autodesk Revit Project File 2024",
+      "relatedFormatPUID": "fmt/TBD-16"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-17",
+      "relatedFormatName": "Autodesk Revit Project File 2025",
+      "relatedFormatPUID": "fmt/TBD-17"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-18",
+      "relatedFormatName": "Autodesk Revit Project File 2026",
+      "relatedFormatPUID": "fmt/TBD-18"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-19",
+      "relatedFormatName": "Autodesk Revit Project File 2027",
+      "relatedFormatPUID": "fmt/TBD-19"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-20",
+      "relatedFormatName": "Autodesk Revit Family File 2009",
+      "relatedFormatPUID": "fmt/TBD-20"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-21",
+      "relatedFormatName": "Autodesk Revit Family File 2011",
+      "relatedFormatPUID": "fmt/TBD-21"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-22",
+      "relatedFormatName": "Autodesk Revit Family File 2012",
+      "relatedFormatPUID": "fmt/TBD-22"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-23",
+      "relatedFormatName": "Autodesk Revit Family File 2013",
+      "relatedFormatPUID": "fmt/TBD-23"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-24",
+      "relatedFormatName": "Autodesk Revit Family File 2014",
+      "relatedFormatPUID": "fmt/TBD-24"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-25",
+      "relatedFormatName": "Autodesk Revit Family File 2015",
+      "relatedFormatPUID": "fmt/TBD-25"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-26",
+      "relatedFormatName": "Autodesk Revit Family File 2016",
+      "relatedFormatPUID": "fmt/TBD-26"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-27",
+      "relatedFormatName": "Autodesk Revit Family File 2017",
+      "relatedFormatPUID": "fmt/TBD-27"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-28",
+      "relatedFormatName": "Autodesk Revit Family File 2018",
+      "relatedFormatPUID": "fmt/TBD-28"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-29",
+      "relatedFormatName": "Autodesk Revit Family File 2020",
+      "relatedFormatPUID": "fmt/TBD-29"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-30",
+      "relatedFormatName": "Autodesk Revit Family File 2021",
+      "relatedFormatPUID": "fmt/TBD-30"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-31",
+      "relatedFormatName": "Autodesk Revit Family File 2022",
+      "relatedFormatPUID": "fmt/TBD-31"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-32",
+      "relatedFormatName": "Autodesk Revit Family File 2023",
+      "relatedFormatPUID": "fmt/TBD-32"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-33",
+      "relatedFormatName": "Autodesk Revit Family File 2024",
+      "relatedFormatPUID": "fmt/TBD-33"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-34",
+      "relatedFormatName": "Autodesk Revit Family File 2025",
+      "relatedFormatPUID": "fmt/TBD-34"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-35",
+      "relatedFormatName": "Autodesk Revit Family File 2026",
+      "relatedFormatPUID": "fmt/TBD-35"
+    },
+    {
+      "relationshipType": "Has lower priority than",
+      "relatedFormatID": "TBD-36",
+      "relatedFormatName": "Autodesk Revit Family File 2027",
+      "relatedFormatPUID": "fmt/TBD-36"
+    }
+  ],
+  "supportedBy": [
+    18
+  ],
+  "developedBy": [
+    18
+  ],
+  "containerSignatures": [
+    {
+      "containerType": "OLE2",
+      "id": "43000",
+      "description": "AutoDesk Revit File 4",
+      "files": [
+        {
+          "path": "Contents",
+          "byteSequences": [
+            {
+              "subSequences": [
+                {
+                  "position": "1",
+                  "subSeqMinOffset": "0",
+                  "subSeqMaxOffset": "0",
+                  "sequence": "62 19 22 05"
+                }
+              ],
+              "reference": "BOFoffset"
+            }
+          ]
+        },
+        {
+          "path": "Formats/Latest",
+          "byteSequences": [
+            {
+              "subSequences": [
+                {
+                  "position": "1",
+                  "subSeqMinOffset": "0",
+                  "subSeqMaxOffset": "0",
+                  "sequence": "1F 8B 08"
+                }
+              ],
+              "reference": "BOFoffset"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "submittedBy": [
+    220,
+    244
+  ]
+}

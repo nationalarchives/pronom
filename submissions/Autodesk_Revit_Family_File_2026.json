@@ -1,0 +1,137 @@
+{
+  "fileFormatID": "TBD-35",
+  "formatName": "Autodesk Revit Family File",
+  "version": "2026",
+  "formatDescription": "Autodesk Revit is 3D modeling software. RTE (template) files and RVT (project) files are actual Revit projects. RFA (family) files and RFT (family template) files are family files that can either be loaded into a project or saved externally.",
+  "releaseDate": null,
+  "binaryFileFormat": null,
+  "formatNote": null,
+  "lastUpdatedDate": "11 Dec 2026",
+  "formatProvenance": "This format can be identified via a container signature in DROID version 6 or later. The PRONOM database cannot currently represent container signatures.",
+  "formatSourceDate": "11 Dec 2026",
+  "formatDisclosure": null,
+  "formatEnvironment": null,
+  "formatRisk": null,
+  "formatAliases": null,
+  "formatTypes": "Model",
+  "formatFamilies": null,
+  "identifiers": [
+    {
+      "identifierText": "fmt/TBD-35",
+      "identifierType": "PUID"
+    }
+  ],
+  "internalSignatures": [],
+  "externalSignatures": [
+    {
+      "externalSignature": "rfa",
+      "signatureType": "File extension"
+    },
+    {
+      "externalSignature": "rft",
+      "signatureType": "File extension"
+    }
+  ],
+  "relationships": [
+    {
+      "relationshipType": "Has priority over",
+      "relatedFormatID": "TBD-18",
+      "relatedFormatName": "Autodesk Revit Project File 2026",
+      "relatedFormatPUID": "fmt/TBD-18"
+    },
+    {
+      "relationshipType": "Has priority over",
+      "relatedFormatID": 2164,
+      "relatedFormatName": "Autodesk Revit File 4",
+      "relatedFormatPUID": "fmt/1346"
+    }
+  ],
+  "supportedBy": [
+    18
+  ],
+  "developedBy": [
+    18
+  ],
+  "containerSignatures": [
+    {
+      "containerType": "OLE2",
+      "id": "43400",
+      "description": "AutoDesk Revit Family File 2026",
+      "files": [
+        {
+          "path": "BasicFileInfo",
+          "byteSequences": [
+            {
+              "subSequences": [
+                {
+                  "position": "1",
+                  "subSeqMinOffset": "0",
+                  "subSeqMaxOffset": "0",
+                  "sequence": "0E 00 00 00"
+                },
+                {
+                  "position": "2",
+                  "subSeqMinOffset": "10",
+                  "subSeqMaxOffset": "10",
+                  "sequence": "04 00 00 00 32 00 30 00 32 00 36 00"
+                }
+              ],
+              "reference": "BOFoffset"
+            }
+          ]
+        },
+        {
+          "path": "Contents",
+          "byteSequences": [
+            {
+              "subSequences": [
+                {
+                  "position": "1",
+                  "subSeqMinOffset": "0",
+                  "subSeqMaxOffset": "0",
+                  "sequence": "62 19 22 05 1C 00 00 00"
+                }
+              ],
+              "reference": "BOFoffset"
+            }
+          ]
+        },
+        {
+          "path": "Formats/Latest",
+          "byteSequences": [
+            {
+              "subSequences": [
+                {
+                  "position": "1",
+                  "subSeqMinOffset": "0",
+                  "subSeqMaxOffset": "0",
+                  "sequence": "1F 8B 08"
+                }
+              ],
+              "reference": "BOFoffset"
+            }
+          ]
+        },
+        {
+          "path": "PartAtom",
+          "byteSequences": [
+            {
+              "subSequences": [
+                {
+                  "position": "1",
+                  "subSeqMinOffset": "0",
+                  "subSeqMaxOffset": "1024",
+                  "sequence": "22 61 70 70 6C 69 63 61 74 69 6F 6E 2F 72 66 61 22"
+                }
+              ],
+              "reference": "BOFoffset"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "submittedBy": [
+    244
+  ]
+}
